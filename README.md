@@ -2,7 +2,11 @@
 
 **Software engineer · Founder & CEO of [Praevoryn](https://www.praevoryn.com) · Nigeria**
 
-I’m Prime. I build web applications and manage recording artists in Onitsha. Working with artists shapes the questions I ask as an engineer. What helps someone take the next step towards a goal? How can a favourite song start a conversation between strangers?
+I’m Prime, a full-stack software engineer and the founder of Praevoryn. My work has grown from building websites for artists, educators and businesses to developing applications with AI assistants, recommendation systems and real-time messaging.
+
+At university, I saw capable people make costly decisions because they lacked guidance or never heard about opportunities in time. That experience shaped why I founded Praevoryn and what I chose to build first.
+
+As CEO, I set the company’s product direction and stay hands-on with engineering. For ASCEND, our flagship platform, I designed the flow from choosing a goal to completing a daily task. I also built the interfaces and database logic that let people save opportunities and track their progress over time.
 
 [Connect on LinkedIn](https://www.linkedin.com/in/chukwudumebi-orakwue-198230419) · [My founder story](https://www.praevoryn.com/founder)
 
