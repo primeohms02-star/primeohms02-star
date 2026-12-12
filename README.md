@@ -2,7 +2,7 @@
 
 **Software engineer · Founder & CEO of [Praevoryn](https://www.praevoryn.com) · Nigeria**
 
-I’m Prime, a full-stack software engineer and the founder of Praevoryn. My work has grown from building websites for artists, educators and businesses to developing applications with AI assistants, recommendation systems and real-time messaging.
+I’m Prime, a software engineer and the founder and CEO of Praevoryn. I build software and intelligent systems that help people move forward with greater clarity, capability and agency.
 
 At university, I saw capable people make costly decisions because they lacked guidance or never heard about opportunities in time. That experience shaped why I founded Praevoryn and what I chose to build first.
 
@@ -12,7 +12,7 @@ As CEO, I set the company’s product direction and stay hands-on with engineeri
 
 ## Products I’m building
 
-### ASCEND · From a goal to a daily action
+### <img src="https://www.praevoryn.com/ascend-logo.png" width="38" alt="" align="middle"> ASCEND · From a goal to a daily action
 
 I built ASCEND around one active mission at a time. Atlas, the AI assistant, helps people assess opportunities, identify missing skills and choose their next action. A timeline keeps a record of the work they’ve done.
 
@@ -20,20 +20,19 @@ I built ASCEND around one active mission at a time. Atlas, the AI assistant, hel
 
 [Explore ASCEND](https://ascendai.space) · [View source](https://github.com/primeohms02-star/ascend)
 
-### Vybkick · Meet someone through music
+### <img src="https://www.praevoryn.com/vybkick-music.jpg" width="38" alt="" align="middle"> Vybkick · Meet friends through music
 
-Pick at least three artists you have on repeat, recommend a song and explain why you love it. Vybkick uses shared favourites to introduce you to another listener. The song and the story behind it give you a conversation starter.
+Pick your three favourite artists on Vybkick Music Connect. Meet someone anywhere in the world who shares your taste, swap a song and chat about what you’ve got on repeat.
 
 **Engineering focus** — I built matching that looks for the closest overlap when an exact match is unavailable, along with real-time chat, voice notes and image sharing.
 
-[View Vybkick source](https://github.com/primeohms02-star/vybkick)
+[Explore Vybkick](https://www.vybkick.com) · [View Vybkick source](https://github.com/primeohms02-star/vybkick)
 
 ## Selected websites
 
 | Project | What I built |
 | --- | --- |
 | [IJE EGO Records](https://ijeegorecords.com) | A label website for artist announcements, releases and shows |
-| [Currency](https://abuchicurrency.com) and [ETOo BIG](https://etoobig.com) | Artist websites that bring biographies, music and social profiles together |
 | [Nuel Global Pathways](https://nuelsglobalpathways.com) | A study abroad website featuring universities in the UK and Canada |
 | [Shotsbybliss](https://shotsbybliss.site) | A photography portfolio |
 | Chickluxe | A fashion storefront featuring handbags |
