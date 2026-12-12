@@ -18,7 +18,7 @@ I built ASCEND around one active mission at a time. Atlas, the AI assistant, hel
 
 **Engineering focus** — I connected AI recommendations to saved opportunities, checklists and progress tracking so users can pick up where they left off.
 
-[Explore ASCEND](https://ascendai.space) · [View source](https://github.com/primeohms02-star/ascend)
+[Explore ASCEND](https://ascendai.space)
 
 ### <img src="https://www.praevoryn.com/vybkick-music.jpg" width="38" alt="" align="middle"> Vybkick · Meet friends through music
 
@@ -26,7 +26,7 @@ Pick your three favourite artists on Vybkick Music Connect. Meet someone anywher
 
 **Engineering focus** — I built matching that looks for the closest overlap when an exact match is unavailable, along with real-time chat, voice notes and image sharing.
 
-[Explore Vybkick](https://www.vybkick.com) · [View Vybkick source](https://github.com/primeohms02-star/vybkick)
+[Explore Vybkick](https://www.vybkick.com)
 
 ## Selected websites
 
