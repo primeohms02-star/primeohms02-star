@@ -36,6 +36,7 @@ Pick your three favourite artists on Vybkick Music Connect. Meet someone anywher
 | [Nuel Global Pathways](https://nuelsglobalpathways.com) | A study abroad website featuring universities in the UK and Canada |
 | [Shotsbybliss](https://shotsbybliss.site) | A photography portfolio |
 | Chickluxe | A fashion storefront featuring handbags |
+| [BOYNASA](https://boynasa.vercel.app/) | Official Afrobeats artist website with animated space-themed visuals, discography, official cover artwork, release countdown and booking information |
 
 ## Tools I use
 
